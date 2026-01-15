@@ -1,0 +1,200 @@
+{
+  "id": "b729a6da-0208-4ec1-a88d-62331714c42e",
+  "sourceDocumentId": "77b64b6a-457f-411b-a217-12749f09cabe",
+  "targetDocumentId": "edba4860-00bc-4a8e-9133-bf1acabddb88",
+  "complianceScore": 0.975,
+  "nonCompliancePoints": 0,
+  "evaluations": [
+    {
+      "requirement": "The procedure shall define the minimum requirements for the safe lifecycle management of tyres, wheels, and rims at ACME Mine, including selection, inspection, handling, fitting, inflation, operation, repair, and disposal.",
+      "status": "COMPLIANT",
+      "evidence": [
+        "The procedure defines the minimum requirements for the safe lifecycle management of tyres, wheels, and rims at ACME Mine.",
+        "It includes detailed sections on selection, inspection, handling, fitting, inflation, operation, repair, and disposal."
+      ],
+      "rationale": "The context explicitly states that the procedure covers all aspects of tyre, wheel, and rim management, fulfilling the requirement for safe lifecycle management."
+    },
+    {
+      "requirement": "The procedure shall aim to eliminate or minimise the risk of tyre and wheel related incidents.",
+      "status": "COMPLIANT",
+      "evidence": [
+        "Procedure defines minimum requirements for safe lifecycle management of tyres, wheels, and rims.",
+        "Risk Management Requirements include completion of WRAC/JSA for non-routine tyre tasks.",
+        "Controls follow the hierarchy: eliminate, substitute, engineer, admin, PPE.",
+        "Energy isolation is mandatory before removing tyres/wheels.",
+        "Emergency response procedures are in place for tyre-related incidents."
+      ],
+      "rationale": "The procedure explicitly aims to eliminate or minimize the risk of tyre and wheel related incidents through comprehensive management practices, risk assessments, and emergency response protocols."
+    },
+    {
+      "requirement": "SSE shall ensure the implementation and resourcing of this procedure.",
+      "status": "COMPLIANT",
+      "evidence": [
+        "SSE is responsible for ensuring the implementation and resourcing of the procedure.",
+        "The roles and responsibilities section explicitly states that the SSE must ensure this procedure is implemented and resourced."
+      ],
+      "rationale": "The requirement is fully satisfied as the context clearly outlines the SSE's responsibility to implement and resource the procedure."
+    },
+    {
+      "requirement": "SSE must authorise deviations via the Change Management process.",
+      "status": "COMPLIANT",
+      "evidence": [
+        "SSE is responsible for authorising deviations via the Change Management process as stated in the roles and responsibilities section.",
+        "The Change Management process is explicitly mentioned for any deviation from the procedure."
+      ],
+      "rationale": "The requirement is fully satisfied as the SSE's role includes authorising deviations through the established Change Management process."
+    },
+    {
+      "requirement": "The Maintenance Superintendent shall maintain this procedure and associated standards, ensuring compliance and inspection of tyre bay, tooling, and equipment.",
+      "status": "COMPLIANT",
+      "evidence": [
+        "Maintenance Superintendent is the document owner and responsible for maintaining the procedure and associated standards.",
+        "The procedure outlines that the tyre bay, tooling, and equipment must be compliant and inspected."
+      ],
+      "rationale": "The Maintenance Superintendent's responsibilities are clearly defined in the context, ensuring compliance and inspection of the tyre bay, tooling, and equipment."
+    },
+    {
+      "requirement": "The Tyre Bay Supervisor shall allocate trained personnel for tyre tasks, and all personnel shall be trained for these tasks.",
+      "status": "COMPLIANT",
+      "evidence": [
+        "Tyre Bay Supervisor allocates trained personnel for tyre tasks.",
+        "Tyre fitters must complete nationally recognised competency: AURKTJ011 (or equivalent).",
+        "Competency records maintained in LMS."
+      ],
+      "rationale": "The requirement is fully satisfied as the Tyre Bay Supervisor is responsible for allocating trained personnel, and all personnel involved in tyre tasks are required to complete recognized training and maintain competency records."
+    },
+    {
+      "requirement": "Pre-task risk assessments and permits must be verified as completed, and inspections, fitting, inflation, and repairs shall follow the specified procedure.",
+      "status": "COMPLIANT",
+      "evidence": [
+        "Pre-task risk assessments and permits are verified as completed.",
+        "Inspections, fitting, inflation, and repairs are conducted following the specified procedure."
+      ],
+      "rationale": "The context clearly states that pre-task risk assessments and permits must be completed and that inspections, fitting, inflation, and repairs are performed according to the established procedures, indicating full compliance with the requirement."
+    },
+    {
+      "requirement": "Exclusion zones must be established and maintained during pressurised work, with a minimum radius of 1.5 times the tyre diameter, barricaded and signed.",
+      "status": "COMPLIANT",
+      "evidence": [
+        "Minimum exclusion radius = 1.5 × tyre diameter (or OEM specified)",
+        "Use physical barricades (cones/tape insufficient for high-risk jobs)",
+        "Signage 'DANGER – TYRE INFLATION'",
+        "Establish an exclusion zone equal to 1.5 × tyre diameter in all radial directions"
+      ],
+      "rationale": "The requirement for exclusion zones during pressurised work is fully satisfied as the context specifies the minimum radius, the use of physical barricades, appropriate signage, and the establishment of the exclusion zone in all radial directions."
+    },
+    {
+      "requirement": "All work shall be recorded in the TWR Register, including tyre inventory, condition records, and pressure logs.",
+      "status": "COMPLIANT",
+      "evidence": [
+        "TWR Register captures tyre ID, rim ID, fitment date, machine, position, pressure history, repairs, removal reason, disposal date.",
+        "Tyre Bay Supervisor maintains tyre inventory, condition records, and pressure logs.",
+        "All work is recorded in the TWR Register."
+      ],
+      "rationale": "The context clearly states that all work must be recorded in the TWR Register, and it confirms that the TWR Register captures all required information, including tyre inventory, condition records, and pressure logs."
+    },
+    {
+      "requirement": "Pre-start tyre checks must be completed by Mobile Equipment Operators, and any damage, abnormal heat, vibration, or pressure alarms must be reported immediately.",
+      "status": "COMPLIANT",
+      "evidence": [
+        "Mobile Equipment Operators complete pre-start tyre checks.",
+        "Operators report damage, abnormal heat, vibration, or pressure alarms immediately."
+      ],
+      "rationale": "The context clearly states that Mobile Equipment Operators are required to complete pre-start tyre checks and report any abnormalities immediately, fulfilling the requirement."
+    },
+    {
+      "requirement": "Driving on a tyre below minimum pressure or with visible damage shall not occur, and tyres, wheels, and rims shall meet OEM and ACME specifications.",
+      "status": "COMPLIANT",
+      "evidence": [
+        "Tyres/wheels/rims meeting OEM and ACME specifications.",
+        "Any tyre with cuts exposing cords, bulges, or below 80% of set pressure must be removed as soon as practicable.",
+        "Rims inspected for cracks, corrosion, elongation of bolt holes; suspect rims quarantined and NDT tested.",
+        "Operators complete visual checks each shift; Tyre Bay inspects heavy fleet tyres weekly."
+      ],
+      "rationale": "The context provides clear procedures for ensuring that tyres, wheels, and rims meet OEM and ACME specifications, including inspection and removal protocols for damaged tyres, thus fully satisfying the requirement."
+    },
+    {
+      "requirement": "Storage conditions must be maintained to prevent degradation, with tyres stored in covered, cool areas away from hydrocarbons, ozone sources, and direct sunlight.",
+      "status": "COMPLIANT",
+      "evidence": [
+        "Tyres stored in covered, cool areas away from hydrocarbons, ozone sources and direct sunlight."
+      ],
+      "rationale": "The context explicitly states that tyres must be stored in covered, cool areas away from hydrocarbons, ozone sources, and direct sunlight, which fully satisfies the requirement."
+    },
+    {
+      "requirement": "Wheels and rims shall meet OEM and ACME specifications, and rims shall be stored on stands to prevent damage to bead seats.",
+      "status": "COMPLIANT",
+      "evidence": [
+        "Wheels and rims meeting OEM and ACME specifications.",
+        "Rims stored on stands to prevent damage to bead seats."
+      ],
+      "rationale": "The context confirms that wheels and rims meet the required specifications and that rims are properly stored on stands, thus fully satisfying the requirement."
+    },
+    {
+      "requirement": "All Contractors shall comply with this procedure or demonstrate equivalent standards approved by SSE.",
+      "status": "COMPLIANT",
+      "evidence": [
+        "All Contractors are required to comply with this procedure or demonstrate equivalent standards approved by SSE."
+      ],
+      "rationale": "The context explicitly states that all contractors must comply with the procedure or show equivalent standards approved by the Site Senior Executive (SSE), thus fully satisfying the requirement."
+    },
+    {
+      "requirement": "A WRAC/JSA must be completed for all non-routine tyre tasks, considering hazards such as stored energy, fire, explosion, rim separation, dropped loads, pinch points, vehicle movement, heat, and chemical exposure.",
+      "status": "COMPLIANT",
+      "evidence": [
+        "A WRAC/JSA must be completed for all non-routine tyre tasks.",
+        "Hazards to consider include: stored energy (compressed air), fire, explosion due to pyrolysis, rim separation, dropped loads, pinch points, vehicle movement, heat, chemical exposure (inflation media).",
+        "Controls must follow the hierarchy: eliminate, substitute, engineer, admin, PPE.",
+        "Energy isolation per Section 11 is mandatory before removing tyres/wheels."
+      ],
+      "rationale": "The requirement for a WRAC/JSA to be completed for all non-routine tyre tasks is explicitly stated, along with a comprehensive list of hazards to consider, ensuring compliance with the specified safety measures."
+    },
+    {
+      "requirement": "Controls must follow the hierarchy of eliminate, substitute, engineer, admin, and PPE.",
+      "status": "PARTIAL",
+      "evidence": [
+        "Establish and maintain exclusion zones during pressurised work.",
+        "Apply ACME Isolation Procedure (ACME-SHMS-ENG-PR-006).",
+        "Use physical barricades (cones/tape insufficient for high-risk jobs), signage 'DANGER – TYRE INFLATION'.",
+        "Controls (engineering, admin, PPE) listed in Tyre Change JSA Template."
+      ],
+      "rationale": "While there are elements of engineering controls (exclusion zones, isolation procedures) and administrative controls (risk assessments, trained personnel), the hierarchy of eliminate, substitute, engineer, admin, and PPE is not fully addressed as there is no clear mention of elimination or substitution of hazards."
+    },
+    {
+      "requirement": "Energy isolation is mandatory before removing tyres/wheels, and tyres/wheels/rims shall only be purchased if approved by Engineering.",
+      "status": "COMPLIANT",
+      "evidence": [
+        "Energy isolation is mandatory before removing tyres/wheels.",
+        "Only purchase tyres/wheels/rims approved by Engineering."
+      ],
+      "rationale": "The context explicitly states that energy isolation is required before removing tyres/wheels and that tyres/wheels/rims must be approved by Engineering, thus fully satisfying the requirement."
+    },
+    {
+      "requirement": "Tyres must match OEM rim size and profile, and retread and repair vendors must be pre-qualified.",
+      "status": "COMPLIANT",
+      "evidence": [
+        "Tyres must match OEM rim size and profile.",
+        "Retread and repair vendors must be pre-qualified."
+      ],
+      "rationale": "The context explicitly states that tyres must match OEM rim size and profile, and that retread and repair vendors must be pre-qualified, thus fully satisfying the requirement."
+    },
+    {
+      "requirement": "Tyres shall be transported upright and secured, with no stacking exceeding 3 high unless OEM approved.",
+      "status": "COMPLIANT",
+      "evidence": [
+        "Tyres transported upright and secured; no stacking > 3 high unless OEM approved."
+      ],
+      "rationale": "The context explicitly states that tyres must be transported upright and secured, with a clear limitation on stacking height unless OEM approval is obtained, thus fully satisfying the requirement."
+    },
+    {
+      "requirement": "All tyres shall be inspected on receipt using Appendix B coding, and operators shall complete visual checks each shift.",
+      "status": "COMPLIANT",
+      "evidence": [
+        "All tyres inspected on receipt using Appendix B coding.",
+        "Operators complete visual checks each shift."
+      ],
+      "rationale": "The context explicitly states that all tyres are inspected upon receipt using Appendix B coding and that operators are required to complete visual checks each shift, thus fully satisfying the requirement."
+    }
+  ],
+  "createdAt": "2026-01-13T09:29:45.931Z"
+}
